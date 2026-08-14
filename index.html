@@ -6,9 +6,9 @@
 <meta name="description" content="TDN Digital — Web design, AI automation and SEO for local businesses in Preston, Lancashire and across the UK. Smart websites built to generate leads and save time."/>
 <meta name="keywords" content="web design Preston, AI automation Preston, web design Lancashire, small business websites, local business websites, SEO for local businesses, website designer Preston"/>
 <meta property="og:title" content="TDN Digital — Smart Websites. Smarter Automation."/>
-<meta property="og:description" content="Custom websites, AI automation and SEO for local businesses across Preston, Lancashire and the UK. Direct founder support. Fixed pricing."/>
+<meta property="og:description" content="Custom websites, AI automation and SEO for local businesses across Preston, Lancashire and the UK. Direct founder support. Fixed setup pricing with optional TDN Care."/>
 <meta property="og:type" content="website"/>
-<meta property="og:url" content="https://tdndigital.co.uk"/>
+<meta property="og:url" content="https://tdndigital.org"/>
 <meta name="robots" content="index, follow"/>
 <title>TDN Digital — Web Design &amp; AI Automation | Preston, Lancashire</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -93,7 +93,11 @@ nav.scrolled{background:rgba(8,8,8,.92);backdrop-filter:blur(24px) saturate(180%
 .nav-links a::after{content:'';position:absolute;bottom:-2px;left:0;right:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .3s var(--ease)}
 .nav-links a:hover,.nav-links a:focus-visible{color:var(--white);outline:none}
 .nav-links a:hover::after,.nav-links a:focus-visible::after{transform:scaleX(1);transform-origin:left}
-.nav-right{display:flex;align-items:center;gap:14px}
+.nav-right{display:flex;align-items:center;gap:12px}
+.nav-right::before{content:'';width:1px;height:22px;background:var(--line);margin:0 2px 0 4px;flex-shrink:0}
+.nav-right .btn-gold{background:rgba(201,168,76,.07);color:var(--gold-lt);padding:10px 16px;border-radius:6px;border:1px solid var(--gold-line);box-shadow:none;font-size:11.5px;letter-spacing:.05em}
+.nav-right .btn-gold::before{display:none}
+.nav-right .btn-gold:hover{transform:none;background:rgba(201,168,76,.12);border-color:var(--gold-line2);color:var(--white);box-shadow:none}
 .nav-hbg{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:none;border:none;border-radius:6px}
 .nav-hbg:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .nav-hbg span{width:22px;height:1.5px;background:var(--white);display:block;transition:all .3s}
@@ -411,8 +415,8 @@ footer{background:var(--ink1);border-top:1px solid var(--line2);padding:72px 0 3
   .why-sticky{position:static}
 }
 @media(max-width:900px){
-  .nav-links,.nav-right .btn-ghost{display:none}
-  .nav-hbg{display:flex}
+  .nav-links,.nav-right{display:none}
+  .nav-hbg{display:flex;margin-left:auto}
   .svc-grid{grid-template-columns:1fr}
   .process-grid{grid-template-columns:1fr 1fr}
   .process-step:not(:last-child)::after{display:none}
@@ -618,7 +622,7 @@ footer{background:var(--ink1);border-top:1px solid var(--line2);padding:72px 0 3
           <li>Local SEO for Preston, Lancashire and beyond</li>
           <li>Technical SEO built into every website we make</li>
           <li>On-page content written to rank and convert</li>
-          <li>Monthly reports so you always know what's working</li>
+          <li>Performance tracking so you can see what's working</li>
         </ul>
         <a href="#calculator" class="svc-cta">See SEO pricing <span class="arr">→</span></a>
       </div>
@@ -937,12 +941,12 @@ footer{background:var(--ink1);border-top:1px solid var(--line2);padding:72px 0 3
     <div class="pricing-cta-box reveal">
       <div class="eyebrow" style="justify-content:center">Transparent pricing</div>
       <h2 class="d d-sec" id="pricing-heading" style="margin-bottom:16px">Know exactly what<br>you'll <em class="d-gold d-italic">pay before you start.</em></h2>
-      <p style="font-size:16px;color:var(--muted);max-width:460px;margin:0 auto 36px;line-height:1.72">Answer 3 quick questions about your business and we'll show you an itemised price for everything you need — no phone call required.</p>
+      <p style="font-size:16px;color:var(--muted);max-width:540px;margin:0 auto 36px;line-height:1.72">Answer 3 quick questions and we'll show you the one-off setup price for your package. There is no compulsory TDN monthly fee. If you want ongoing updates, monitored security and support after launch, TDN Care is available for £49/month.</p>
       <div style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;position:relative;z-index:1">
         <a href="#calculator" class="btn btn-gold" style="font-size:15px;padding:16px 36px">Get your free website plan <span class="arr">→</span></a>
         <a href="#contact" class="btn btn-ghost" style="font-size:14px;padding:15px 28px">Prefer a call? Book here</a>
       </div>
-      <p style="font-size:12px;color:var(--dim);margin-top:18px;letter-spacing:.03em;position:relative;z-index:1">Takes 60 seconds · Fixed prices · No obligation</p>
+      <p style="font-size:12px;color:var(--dim);margin-top:18px;letter-spacing:.03em;position:relative;z-index:1">Takes 60 seconds · Fixed setup prices · TDN Care optional</p>
     </div>
   </div>
 </section>
@@ -1024,18 +1028,6 @@ footer{background:var(--ink1);border-top:1px solid var(--line2);padding:72px 0 3
 
 
 
-/* ── NAV ── */
-nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1px solid var(--line2);background:rgba(8,8,8,0.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
-
-.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
-.nav-logo-text{font-family:var(--display);font-size:19px;font-weight:800;letter-spacing:-0.03em;color:var(--white);display:flex;align-items:center;gap:2px}
-.logo-dot{color:var(--gold)}
-.nav-back{font-size:12px;font-weight:600;color:var(--muted);text-decoration:none;letter-spacing:0.04em;transition:color 0.2s;display:flex;align-items:center;gap:6px}
-.nav-back:hover{color:var(--gold)}
-
-/* ── LAYOUT ── */
-.page{padding-top:68px;min-height:100vh}
-
 
 /* ── STEP PROGRESS ── */
 .progress-bar{padding:28px 0 0;position:relative}
@@ -1080,7 +1072,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1p
 .option-card.selected::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
 .option-icon{width:44px;height:44px;border-radius:10px;background:var(--ink4);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;transition:all 0.3s;position:relative;z-index:1}
 .option-card.selected .option-icon{background:var(--gold-glow2);border-color:var(--gold-line)}
-.option-
+.option-body{flex:1;min-width:0}
 .option-name{font-size:14px;font-weight:700;letter-spacing:-0.01em;margin-bottom:3px;color:var(--body);transition:color 0.2s}
 .option-card.selected .option-name{color:var(--white)}
 .option-desc{font-size:12px;color:var(--dim);line-height:1.5}
@@ -1117,7 +1109,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1p
 .calc-svc-card:hover{background:rgba(255,255,255,0.025)}
 .calc-svc-card.on{background:var(--gold-glow)}
 .calc-svc-card.on::before{content:'';position:absolute;left:0;top:15%;bottom:15%;width:2px;background:linear-gradient(to bottom,transparent,var(--gold),transparent);border-radius:0 2px 2px 0}
-.svc-recommended-badge{position:absolute;top:10px;right:14px;font-size:9px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold-dk);background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.2);padding:2px 7px;border-radius:100px}
+.svc-recommended-badge{position:static;display:inline-flex;align-self:flex-end;font-size:9px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold-dk);background:rgba(201,168,76,0.12);border:1px solid rgba(201,168,76,0.2);padding:2px 7px;border-radius:100px;margin-bottom:6px;white-space:nowrap}
 
 .svc-toggle{width:38px;height:21px;background:var(--ink5);border:1px solid var(--line);border-radius:100px;position:relative;flex-shrink:0;margin-right:14px;transition:background 0.25s,border-color 0.25s}
 .svc-toggle::after{content:'';position:absolute;top:3px;left:3px;width:13px;height:13px;border-radius:50%;background:var(--muted);transition:transform 0.25s var(--ease),background 0.25s}
@@ -1128,11 +1120,39 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1p
 .svc-name{font-size:13.5px;font-weight:600;color:var(--body);letter-spacing:-0.01em;margin-bottom:2px;transition:color 0.2s}
 .calc-svc-card.on .svc-name{color:var(--white)}
 .svc-desc{font-size:11.5px;color:var(--dim);line-height:1.45}
-.svc-price-col{text-align:right;flex-shrink:0}
-.svc-setup{font-size:13px;font-weight:700;color:var(--body);letter-spacing:-0.01em}
+.svc-price-col{text-align:right;flex:0 0 132px;min-width:132px;display:flex;flex-direction:column;align-items:flex-end;justify-content:center}
+.svc-setup{font-size:13px;font-weight:700;color:var(--body);letter-spacing:-0.01em;line-height:1.2}
 .calc-svc-card.on .svc-setup{color:var(--gold-lt)}
-.svc-monthly{font-size:11px;color:var(--dim);margin-top:1px}
+.svc-monthly{font-size:11px;color:var(--dim);margin-top:3px;line-height:1.3;white-space:nowrap}
 .calc-svc-card.on .svc-monthly{color:var(--gold);opacity:0.7}
+
+
+/* ── OPTIONAL TDN CARE ── */
+.care-wrap{margin:4px 12px 16px;padding:18px;border-top:1px solid var(--line2);background:linear-gradient(180deg,rgba(201,168,76,.035),transparent)}
+.care-kicker{font-size:9.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);opacity:.8;margin-bottom:8px}
+.care-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:7px}
+.care-heading strong{font-family:var(--display);font-size:19px;letter-spacing:-.02em}
+.care-heading span{font-family:var(--display);font-size:18px;font-weight:800;color:var(--gold-lt);white-space:nowrap}
+.care-heading span small{font-family:var(--sans);font-size:10px;font-weight:500;color:var(--dim)}
+.care-lead{font-size:12px;color:var(--muted);line-height:1.6;margin-bottom:13px}
+.care-card{display:flex;align-items:center;gap:13px;padding:14px 15px;border:1px solid var(--line);border-radius:13px;background:var(--ink1);cursor:pointer;transition:background .25s,border-color .25s;user-select:none}
+.care-card:hover{border-color:var(--line3)}
+.care-card.on{background:var(--gold-glow);border-color:var(--gold-line2)}
+.care-toggle{width:38px;height:21px;background:var(--ink5);border:1px solid var(--line);border-radius:100px;position:relative;flex-shrink:0;transition:background .25s,border-color .25s}
+.care-toggle::after{content:'';position:absolute;top:3px;left:3px;width:13px;height:13px;border-radius:50%;background:var(--muted);transition:transform .25s var(--ease),background .25s}
+.care-card.on .care-toggle{background:var(--gold);border-color:var(--gold)}
+.care-card.on .care-toggle::after{transform:translateX(17px);background:var(--ink)}
+.care-info{flex:1;min-width:0}
+.care-name{font-size:13px;font-weight:700;color:var(--body);margin-bottom:2px}
+.care-card.on .care-name{color:var(--white)}
+.care-desc{font-size:11.5px;color:var(--dim);line-height:1.45}
+.care-price{font-family:var(--display);font-size:18px;font-weight:800;color:var(--gold-lt);white-space:nowrap}
+.care-price small{font-family:var(--sans);font-size:10px;font-weight:500;color:var(--dim)}
+.care-includes{display:grid;grid-template-columns:1fr 1fr;gap:7px 12px;margin:12px 2px 0}
+.care-includes span{font-size:10.8px;color:var(--muted);line-height:1.4}
+.care-includes span::first-letter{color:var(--gold)}
+.care-note{margin-top:12px;padding:10px 12px;border-radius:9px;background:rgba(255,255,255,.02);border:1px solid var(--line2);font-size:10.8px;color:var(--dim);line-height:1.55}
+.care-note strong{color:var(--body)}
 
 /* ── STICKY QUOTE PANEL ── */
 .quote-sticky{position:sticky;top:88px}
@@ -1183,6 +1203,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1p
 .mb-block .mb-lbl{font-size:9px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--dim);margin-bottom:2px}
 .mb-block .mb-val{font-family:var(--display);font-size:20px;font-weight:800;letter-spacing:-0.02em;line-height:1;display:flex;align-items:baseline;gap:2px}
 .mb-block .mb-val span{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--gold)}
+.mb-block .mb-val small{font-family:var(--sans);font-size:9px;font-weight:500;color:var(--dim);margin-left:1px}
+.mb-cta{text-decoration:none}
 .mb-cta{background:linear-gradient(135deg,var(--gold-lt),var(--gold),var(--gold-dk));color:var(--ink);font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:0.04em;padding:12px 20px;border-radius:8px;border:none;cursor:pointer;white-space:nowrap;flex-shrink:0}
 
 /* ── MODAL ── */
@@ -1196,7 +1218,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1p
 .modal-head p{font-size:13px;color:var(--dim)}
 .modal-x{position:absolute;top:18px;right:18px;width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;font-size:15px;display:flex;align-items:center;justify-content:center;transition:all 0.2s}
 .modal-x:hover{border-color:var(--line3);color:var(--white)}
-.modal-
+.modal-body{padding:22px 32px 28px}
 
 .m-summary{background:var(--ink1);border:1px solid var(--line2);border-radius:14px;padding:18px 20px;margin-bottom:20px}
 .m-summary-title{font-size:9.5px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
@@ -1248,36 +1270,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1p
   opacity:1;max-height:120px;pointer-events:auto;
 }
 .svc-impact-icon{font-size:16px;line-height:1;flex-shrink:0;margin-top:1px}
-.svc-impact-
+.svc-impact-body{flex:1;min-width:0}
 .svc-impact-headline{display:flex;align-items:baseline;gap:6px;margin-bottom:3px;flex-wrap:wrap}
 .svc-impact-stat{font-size:14px;font-weight:800;color:var(--gold-lt);letter-spacing:-0.02em;font-family:var(--display)}
 .svc-impact-label{font-size:11px;font-weight:600;color:var(--gold);opacity:0.7;letter-spacing:0.02em}
 .svc-impact-detail{font-size:11.5px;color:var(--dim);line-height:1.55}
-
-/* ── RESPONSIVE ── */
-@media(max-width:900px){
-  .engine-grid{grid-template-columns:1fr}
-  .quote-sticky{display:none}
-  .mobile-bar{display:flex}
-  .steps-outer{padding-bottom:160px}
-  .options-grid.cols-3{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:600px){
-  .wrap{padding:0 16px}
-  .nav-inner{padding:0 16px}
-  .options-grid.cols-3,.options-grid.cols-2{grid-template-columns:1fr}
-  .option-card{padding:18px 16px}
-  .form-row{grid-template-columns:1fr}
-  .modal-
-  .modal-head{padding:22px 20px 18px}
-  .modal-x{top:14px;right:14px}
-  .progress-label{display:none}
-  .rec-header{padding:20px 20px 16px}
-  .services-list{padding:6px}
-  .calc-svc-card{padding:12px 14px}
-}
-}
-
 
 /* ── Responsive overrides inside calculator section ── */
 @media(max-width:900px){
@@ -1289,7 +1286,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1p
 }
 @media(max-width:600px){
   .calc-wrap{padding:0 20px}
-  .calc-page-header{padding:72px 20px 0}
+  .calc-page-header{padding:0 20px 44px}
   .options-grid.cols-3,.options-grid.cols-2{grid-template-columns:1fr}
   .option-card{padding:18px 16px}
   .form-row{grid-template-columns:1fr}
@@ -1299,25 +1296,14 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1p
   .progress-label{display:none}
   .rec-header{padding:20px 20px 16px}
   .services-list{padding:6px}
-  .calc-svc-card{padding:12px 14px}
-}
-
-/* Mobile calculator price bar fix */
-@media(max-width:900px){
-  #mobileBar.mobile-bar{
-    position:fixed;
-    bottom:0;
-    left:0;
-    right:0;
-    z-index:9999;
-    display:none;
-  }
-}
-@media(max-width:600px){
-  #mobileBar.mobile-bar{padding:12px 14px;gap:10px}
-  #mobileBar .mb-totals{gap:14px}
-  #mobileBar .mb-val{font-size:18px}
-  #mobileBar .mb-cta{padding:11px 14px;font-size:11px}
+  .calc-svc-card{padding:12px 14px;align-items:flex-start;flex-wrap:wrap;row-gap:8px}
+  .svc-toggle{margin-top:2px}
+  .svc-info{flex:1 1 calc(100% - 52px);padding-right:0}
+  .svc-price-col{flex:0 0 calc(100% - 52px);min-width:0;margin-left:52px;align-items:flex-start;text-align:left;padding-top:2px}
+  .svc-recommended-badge{align-self:flex-start;margin-bottom:5px}
+  .care-wrap{margin:4px 6px 12px;padding:16px 12px}
+  .care-includes{grid-template-columns:1fr}
+  .care-heading{align-items:flex-start}
 }
 </style>
 
@@ -1325,7 +1311,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1p
   <div class="calc-page-header">
     <div class="eyebrow" style="justify-content:center">Free website quote</div>
     <h2 class="d d-sec" id="calc-h">Build your <em class="d-gold d-italic">exact</em> package.</h2>
-    <p>Answer 3 quick questions and we'll instantly recommend the right services for your business — with live pricing.</p>
+    <p>Answer 3 quick questions and we'll recommend the right one-off setup for your business — with live pricing and no compulsory TDN monthly fee.</p>
   </div>
   <div class="calc-wrap">
     <!-- PROGRESS -->
@@ -1407,6 +1393,26 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1p
                 <div class="rec-subtitle" id="recSubtitle">Based on your answers, here's what we suggest. Toggle anything on or off.</div>
               </div>
               <div class="services-list" id="servicesList"></div>
+              <div class="care-wrap" aria-label="Optional TDN Care plan">
+                <div class="care-kicker">Optional aftercare</div>
+                <div class="care-heading"><strong>TDN Care</strong><span>£49<small>/month</small></span></div>
+                <p class="care-lead">Your website is yours once the one-off setup is paid. Core security and the agreed build are included at launch — there is no compulsory TDN monthly fee.</p>
+                <div class="care-card" id="careCard" role="checkbox" aria-checked="false" tabindex="0" onclick="toggleCare()" onkeydown="handleCareKey(event)">
+                  <div class="care-toggle" aria-hidden="true"></div>
+                  <div class="care-info">
+                    <div class="care-name">Add TDN Care</div>
+                    <div class="care-desc">Stay hands-off after launch with ongoing updates, monitored security, maintenance checks and priority support.</div>
+                  </div>
+                  <div class="care-price">£49<small>/mo</small></div>
+                </div>
+                <div class="care-includes">
+                  <span>✓ Routine text &amp; image updates</span>
+                  <span>✓ Monitored security checks</span>
+                  <span>✓ Maintenance &amp; backup checks</span>
+                  <span>✓ Priority support &amp; fixes</span>
+                </div>
+                <div class="care-note"><strong>Without TDN Care: £0/month to TDN.</strong> The site still launches with its core security in place. Ongoing monitoring or future edits can be requested separately if needed. Any third-party software, API or hosting charges required by a chosen feature are confirmed before work starts.</div>
+              </div>
             </div>
           </div>
 
@@ -1427,19 +1433,19 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1p
                   <div class="qp-total-per">one-time</div>
                 </div>
                 <div class="qp-total-blk">
-                  <div class="qp-total-lbl">Monthly</div>
+                  <div class="qp-total-lbl">TDN Care</div>
                   <div class="qp-total-amt">
                     <span class="qp-total-curr">£</span>
                     <span class="qp-total-num" id="monthlyNum">0</span>
                   </div>
-                  <div class="qp-total-per">per month</div>
+                  <div class="qp-total-per">optional / month</div>
                 </div>
               </div>
               <div class="qp-breakdown">
                 <div class="qp-bd-title">Breakdown</div>
                 <div id="qpBreakdown"><div class="qp-empty">No services selected</div></div>
               </div>
-              <div class="qp-bundle" id="bundleNote">Bundle pricing available — <strong>ask us</strong> about a discount when adding 3+ services.</div>
+              <div class="qp-bundle" id="bundleNote"><strong>No compulsory monthly fee.</strong> Your setup total is the one-off price for the selected build. TDN Care is optional.</div>
               <div class="qp-cta">
                 <a class="btn-get-quote" id="getQuoteBtn" href="#contact">Book your free discovery call →</a>
                 <button type="button" class="btn-reset" onclick="restartFlow()">← Start again</button>
@@ -1462,11 +1468,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;border-bottom:1p
       <div class="mb-val"><span>£</span><strong id="mbSetup">0</strong></div>
     </div>
     <div class="mb-block">
-      <div class="mb-lbl">Monthly</div>
-      <div class="mb-val"><span>£</span><strong id="mbMonthly">0</strong></div>
+      <div class="mb-lbl">TDN Care</div>
+      <div class="mb-val"><span>£</span><strong id="mbMonthly">0</strong><small>/mo</small></div>
     </div>
   </div>
-  <a href="#contact" class="mb-cta" onclick="document.getElementById('mobileBar').style.display='none'">Book call →</a>
+  <a class="mb-cta" href="#contact">Enquire →</a>
 </div>
 
 <!-- MODAL -->
@@ -1648,21 +1654,21 @@ const SIT_OPTIONS = [
 ];
 
 const SERVICES = [
-  {id:'website',  group:'Core',            name:'Website Design & Development', desc:'Custom site, mobile-first, conversion-optimised',           setup:499, monthly:99,  oneoff:false, core:true,
+  {id:'website',  group:'Core',            name:'Website Design & Development', desc:'Custom site, mobile-first, conversion-optimised',           setup:499, monthly:0,   oneoff:true, core:true,
    impact:{icon:'📊', stat:'2–3×', label:'average increase in enquiries', detail:'A conversion-focused site typically doubles or triples the number of visitors who contact you.'}},
-  {id:'chatbot',  group:'AI & Automation', name:'AI Chatbot',                   desc:'Qualifies leads 24/7, plugs into your CRM',                 setup:199, monthly:29,  oneoff:false,
+  {id:'chatbot',  group:'AI & Automation', name:'AI Chatbot',                   desc:'Qualifies leads 24/7, plugs into your CRM',                 setup:199, monthly:0,   oneoff:true,
    impact:{icon:'⏱️', stat:'5–15 hrs', label:'saved per month', detail:'Handles common questions, qualifies leads and collects details — without you lifting a finger.'}},
-  {id:'quotes',   group:'AI & Automation', name:'Quote Calculator',             desc:'Let visitors self-quote on your site',                       setup:149, monthly:19,  oneoff:false,
+  {id:'quotes',   group:'AI & Automation', name:'Quote Calculator',             desc:'Let visitors self-quote on your site',                       setup:149, monthly:0,   oneoff:true,
    impact:{icon:'💬', stat:'30–50%', label:'fewer back-and-forth emails', detail:'Customers self-serve their own quote estimate, so you only spend time on serious, informed enquiries.'}},
-  {id:'booking',  group:'AI & Automation', name:'Online Booking System',        desc:'Calendar-linked bookings, automated confirmations',          setup:99,  monthly:9,   oneoff:false,
+  {id:'booking',  group:'AI & Automation', name:'Online Booking System',        desc:'Calendar-linked bookings, automated confirmations',          setup:99,  monthly:0,   oneoff:true,
    impact:{icon:'📅', stat:'24/7', label:'bookings without phone calls', detail:'Customers book instantly at any hour — no missed calls, no phone tag, no lost jobs.'}},
-  {id:'reviews',  group:'AI & Automation', name:'Review Collection System',     desc:'Automated post-job review requests via SMS/email',           setup:99,  monthly:9,   oneoff:false,
+  {id:'reviews',  group:'AI & Automation', name:'Review Collection System',     desc:'Automated post-job review requests via SMS/email',           setup:99,  monthly:0,   oneoff:true,
    impact:{icon:'⭐', stat:'20–50%', label:'more Google reviews', detail:'Automated follow-ups sent at the perfect moment catch happy customers when the job is fresh.'}},
-  {id:'seo',      group:'SEO & Visibility',name:'Advanced SEO',                 desc:'Technical + on-page SEO with monthly reporting',             setup:199, monthly:49,  oneoff:false,
+  {id:'seo',      group:'SEO & Visibility',name:'Advanced SEO',                 desc:'Technical + on-page SEO setup for stronger local visibility',             setup:199, monthly:0,   oneoff:true,
    impact:{icon:'🔍', stat:'3–6 mo', label:'to measurable ranking gains', detail:'Steadily builds your local search presence so customers find you first — without paying for ads.'}},
   {id:'gbp',      group:'SEO & Visibility',name:'Google Business Profile',      desc:'Full optimisation of your GBP listing',                      setup:99,  monthly:0,   oneoff:true,
    impact:{icon:'📍', stat:'Top 3', label:'local map pack visibility', detail:'An optimised GBP puts you on the map — literally. Most local searches end with a map pack click.'}},
-  {id:'analytics',group:'SEO & Visibility',name:'Analytics Dashboard',          desc:'Custom GA4 dashboard tracking key metrics',                  setup:49,  monthly:9,   oneoff:false,
+  {id:'analytics',group:'SEO & Visibility',name:'Analytics Dashboard',          desc:'Custom GA4 dashboard tracking key metrics',                  setup:49,  monthly:0,   oneoff:true,
    impact:{icon:'📈', stat:'Clear', label:'view of what\'s working', detail:'Know exactly which pages, sources and campaigns bring leads — so every decision is backed by data.'}},
   {id:'faq',      group:'Content & Trust', name:'FAQ Page',                     desc:'Structured FAQ reducing enquiries and boosting SEO',         setup:49,  monthly:0,   oneoff:true,
    impact:{icon:'✅', stat:'20–35%', label:'fewer repetitive enquiries', detail:'Answers the questions every customer asks before calling — saving you time and building trust.'}},
@@ -1698,6 +1704,7 @@ const state = {
   biz: null, goal: null, sit: null,
   recommended: new Set(),
   active: new Set(),
+  care: false,
 };
 
 // ── STEP RENDERING ────────────────────────────────────────
@@ -1777,8 +1784,10 @@ function buildStep4() {
 
   // Compute recommendation
   state.recommended = computeRecommended(state.biz, state.goal, state.sit);
-  // Set initial active = recommended
+  // Set initial active = recommended and keep aftercare opt-in only
   state.active = new Set(state.recommended);
+  state.care = false;
+  updateCareUI();
 
   // Rec panel title
   document.getElementById('recTitle').textContent = `Your recommended package`;
@@ -1819,9 +1828,8 @@ function renderServicesList() {
       div.setAttribute('aria-checked', isOn);
       div.setAttribute('tabindex','0');
 
-      const mStr = s.oneoff ? 'One-off' : s.monthly > 0 ? `+£${s.monthly}/mo` : 'No monthly';
+      const mStr = 'One-off · £0/mo TDN';
       div.innerHTML = `
-        ${isRec ? `<div class="svc-recommended-badge">Recommended</div>` : ''}
         <div class="svc-toggle"></div>
         <div class="svc-info">
           <div class="svc-name">${s.name}${s.core?` <span style="font-size:9px;font-weight:800;letter-spacing:0.08em;color:var(--gold);background:var(--gold-glow);border:1px solid var(--gold-line);padding:2px 7px;border-radius:100px;vertical-align:middle">Core</span>`:''}
@@ -1829,6 +1837,7 @@ function renderServicesList() {
           <div class="svc-desc">${s.desc}</div>
         </div>
         <div class="svc-price-col">
+          ${isRec ? `<div class="svc-recommended-badge">Recommended</div>` : ''}
           <div class="svc-setup">£${s.setup}</div>
           <div class="svc-monthly">${mStr}</div>
         </div>`;
@@ -1866,22 +1875,44 @@ function renderServicesList() {
   });
 }
 
+// ── TDN CARE ──────────────────────────────────────────────
+function updateCareUI() {
+  const card = document.getElementById('careCard');
+  if(!card) return;
+  card.classList.toggle('on', state.care);
+  card.setAttribute('aria-checked', state.care ? 'true' : 'false');
+}
+
+function toggleCare() {
+  state.care = !state.care;
+  updateCareUI();
+  updateTotals();
+}
+
+function handleCareKey(e) {
+  if(e.key === ' ' || e.key === 'Enter') {
+    e.preventDefault();
+    toggleCare();
+  }
+}
+
 // ── TOTALS ────────────────────────────────────────────────
 function updateTotals() {
-  let setup = 0, monthly = 0;
+  let setup = 0;
   state.active.forEach(id => {
     const s = SERVICES.find(x=>x.id===id);
-    if(s){ setup += s.setup; monthly += s.monthly; }
+    if(s) setup += s.setup;
   });
+  const monthly = state.care ? 49 : 0;
 
   animateNum('setupNum', setup);
   animateNum('monthlyNum', monthly);
-  document.getElementById('mbSetup').textContent = setup;
-  document.getElementById('mbMonthly').textContent = monthly;
+  const mbSetup = document.getElementById('mbSetup');
+  const mbMonthly = document.getElementById('mbMonthly');
+  if(mbSetup) mbSetup.textContent = setup;
+  if(mbMonthly) mbMonthly.textContent = monthly;
 
-  const count = state.active.size;
-  document.getElementById('bundleNote').classList.toggle('show', count >= 3);
-  document.getElementById('getQuoteBtn').disabled = count === 0;
+  document.getElementById('bundleNote').classList.add('show');
 
   renderBreakdown();
 }
@@ -1904,22 +1935,33 @@ function renderBreakdown() {
   active.forEach(s => {
     const div = document.createElement('div');
     div.className = 'qp-bd-item';
-    const mStr = s.oneoff ? '—' : s.monthly>0 ? `£${s.monthly}/mo` : '—';
     div.innerHTML = `
       <div class="qp-bd-name${s.core?' core-name':''}">${s.name}</div>
       <div class="qp-bd-cost">
         <div class="qp-bd-setup">£${s.setup}</div>
-        <div class="qp-bd-mo">${mStr}</div>
+        <div class="qp-bd-mo">one-off</div>
       </div>`;
     container.appendChild(div);
   });
+  if(state.care) {
+    const care = document.createElement('div');
+    care.className = 'qp-bd-item';
+    care.innerHTML = `
+      <div class="qp-bd-name core-name">TDN Care</div>
+      <div class="qp-bd-cost">
+        <div class="qp-bd-setup">£49/mo</div>
+        <div class="qp-bd-mo">optional aftercare</div>
+      </div>`;
+    container.appendChild(care);
+  }
 }
 
 // ── MODAL ─────────────────────────────────────────────────
 function openModal() {
   const active = SERVICES.filter(s => state.active.has(s.id));
-  let setup = 0, monthly = 0;
-  active.forEach(s => { setup += s.setup; monthly += s.monthly; });
+  let setup = 0;
+  active.forEach(s => { setup += s.setup; });
+  const monthly = state.care ? 49 : 0;
 
   const bizLabel  = BIZ_OPTIONS.find(o=>o.id===state.biz)?.name  || '';
   const goalLabel = GOAL_OPTIONS.find(o=>o.id===state.goal)?.name || '';
@@ -1928,10 +1970,11 @@ function openModal() {
   // Build modal summary
   const chips = [bizLabel, goalLabel, sitLabel].filter(Boolean)
     .map(c=>`<div class="m-ctx-chip">${c}</div>`).join('');
-  const rows = active.map(s => {
-    const m = s.oneoff ? 'one-off' : s.monthly>0 ? `+ £${s.monthly}/mo` : '';
-    return `<div class="m-svc-row"><span>${s.name}</span><span>£${s.setup}${m?' '+m:''}</span></div>`;
-  }).join('');
+  const rows = active.map(s =>
+    `<div class="m-svc-row"><span>${s.name}</span><span>£${s.setup} one-off</span></div>`
+  ).join('') + (state.care
+    ? `<div class="m-svc-row"><span>TDN Care</span><span>£49/month</span></div>`
+    : `<div class="m-svc-row"><span>TDN Care</span><span>Not selected · £0/month</span></div>`);
 
   document.getElementById('mSummary').innerHTML = `
     <div class="m-summary-title">Your selections</div>
@@ -1939,7 +1982,7 @@ function openModal() {
     ${rows}
     <div class="m-totals-row">
       <div class="m-total-blk"><div class="m-total-lbl">Setup total</div><div class="m-total-val"><s>£</s>${setup}</div></div>
-      <div class="m-total-blk"><div class="m-total-lbl">Monthly</div><div class="m-total-val"><s>£</s>${monthly}<span style="font-size:11px;color:var(--dim);font-family:var(--sans);font-weight:400;">/mo</span></div></div>
+      <div class="m-total-blk"><div class="m-total-lbl">TDN Care</div><div class="m-total-val"><s>£</s>${monthly}<span style="font-size:11px;color:var(--dim);font-family:var(--sans);font-weight:400;">/mo</span></div></div>
     </div>`;
 
   // Pre-fill services field
@@ -1949,13 +1992,10 @@ function openModal() {
     `Current situation: ${sitLabel}`,
     ``,
     `Selected services:`,
-    ...active.map(s => {
-      const m = s.oneoff ? 'one-off' : s.monthly>0 ? `+ £${s.monthly}/mo` : '';
-      return `  • ${s.name} — £${s.setup} setup${m?' '+m:''}`;
-    }),
+    ...active.map(s => `  • ${s.name} — £${s.setup} one-off`),
     ``,
     `Setup total: £${setup}`,
-    `Monthly total: £${monthly}/mo`,
+    `TDN Care: ${state.care ? 'Selected — £49/month' : 'Not selected — £0/month'}`,
   ].join('\n');
   document.getElementById('preField').textContent = preText;
 
@@ -1999,7 +2039,8 @@ function submitForm() {
 // ── RESTART ───────────────────────────────────────────────
 function restartFlow() {
   state.biz = null; state.goal = null; state.sit = null;
-  state.active = new Set(); state.recommended = new Set();
+  state.active = new Set(); state.recommended = new Set(); state.care = false;
+  updateCareUI();
   ['next-1','next-2','next-3'].forEach(id => document.getElementById(id).disabled = true);
   document.getElementById('mobileBar').style.display = 'none';
   document.getElementById(`step-4`).classList.remove('active');
